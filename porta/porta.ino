@@ -3,8 +3,8 @@
 #include <ESP32Servo.h>
 
 // ===== WIFI =====
-const char* ssid = "ZAP-1A83";
-const char* password = "YPUY7TJ4RB";
+const char* ssid = "WIFI";
+const char* password = "123456789";
 
 // ===== PINOS =====
 #define PINO_HIGH 15
